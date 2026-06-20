@@ -1,0 +1,237 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*  CARD BACKGROUND*/
+.container{
+     height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    background:linear-gradient(135deg, #D4C8E8 0%, #7F77DD 50%, #534AB7 100%) 
+}
+
+/*  CARD AND STYLING*/
+.card{
+    background: linear-gradient(135deg, #6f62d2 0%, #7162d0 40%, #453a94 100%);
+    border-radius: 0 10px 10px 0;
+    max-width: 400px;
+    width: 100%;
+    height: 600px;
+    box-shadow: -5px 0px 20px rgba(0, 0, 0, 0.25);
+    position: relative;
+    overflow: hidden;
+}
+
+.background-1{
+    background: white;
+    width: 380px;
+    position: absolute;
+    display: block;
+    height: 580px;
+    border-radius: 55px;
+    transform: rotate(45deg);
+    left: -200px;
+    bottom: -30px;
+    top: -10px;
+   z-index: 1;
+}
+
+.background-2{
+    background: linear-gradient(90deg, #5b51ab 0%, #9e8ee6 50%, #523bb7 90%);
+    width: 380px;
+    position: absolute;
+    display: block;
+    height: 480px;
+    border-radius: 50px;
+    transform: rotate(45deg);
+    top: -420px;
+    right: -90px;
+}
+
+.background-3{
+    background: linear-gradient(  #3d3578 0% 50%, #362a6f 100%);
+    width: 150px;
+    position: absolute;
+    display: block;
+    height: 600px;
+    border-radius: 55px;
+    transform: rotate(45deg);
+    right: 25px;
+    top: -72px;
+    bottom: -20px;
+}
+
+.background-4{
+    background: linear-gradient( #6c59c4 0%, #6f61d0 50%, #7158d5 100%);
+    width: 380px;
+    position: absolute;
+    display: block;
+    height: 580px;
+    border-radius: 55px;
+    transform: rotate(45deg);
+    top: 440px;
+    right: -20px;
+}
+
+/*  FORM STYLING*/
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    position: absolute;
+    left: 30px;
+    top: 100px;
+    width: 320px;
+    z-index: 2;
+}
+
+form h2{
+    font-size: 2rem;
+    font-weight: 700;
+    color: #3d3a66;
+    margin-bottom: 4px;
+}
+
+form p{
+    color: #7f7b9e;
+    font-size: 0.95rem;
+}
+
+.form-group{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* INPUT STYLING*/
+.input-icon{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    color: #6c5fd3;
+    font-size: 1rem;
+}
+
+.input-wrapper{
+    position: relative;
+}
+
+input{
+    width: 70%;
+    border: none;
+    border-bottom: 1.5px solid #7d75a459;
+    background: transparent;
+    color: #3b365e;
+    font-size: 1rem;
+    padding: 14px 0 10px 40px;
+    outline: none;
+    font-weight: bold;
+     
+}
+
+
+input:focus{
+     border-top: none;
+     border-left: none;
+     border-right: none;
+    border-bottom: 3px solid #6c5fd3 ;
+}
+
+.input-icon{
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.input-icon img{
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+}
+
+input::placeholder{
+    color: #a39fc9;
+}
+
+/* BUTTON STYLING*/
+button{
+    width: 75%;
+    padding: 16px 34px;
+    border: 1px solid white;
+    border-radius: 32px;
+    background: #ffffff;
+    color: #5e4ce2;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    cursor: pointer;
+    box-shadow: 0 18px 35px #3d2f9729;
+    position: relative;
+
+}
+
+button::after{
+    content: '>';
+    display: inline-block;
+    margin-left: 50px;
+    font-size: 1rem;
+}
+
+button:hover{
+    color: white;
+    background-color: #5e4ce2;
+}
+
+.social-login{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 8px;
+    align-items: flex-end;
+    text-align: right;
+}
+
+/* LOGIN VIA SECTION*/
+.social-login p{
+    color: #ffffff;
+    font-size: 1rem;
+    letter-spacing: 0.05em;
+    width: 100%;
+    padding: 0px;
+    margin-top: 30px;
+    margin-right: 25px;
+    margin-bottom: 0;
+    font-weight: bold;
+}
+
+.social-icons{
+    display: flex;
+    gap: 12px;
+    position: absolute;
+    bottom: -50px;
+    right: -20px;
+}
+
+.social-icon{
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #675fc5;
+}
+
+.social-icon img{
+    width: 24px;
+    height: 24px;
+    
+    
+}
+
